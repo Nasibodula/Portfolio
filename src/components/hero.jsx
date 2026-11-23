@@ -116,7 +116,13 @@ const Hero = () => {
           </p>
           <div className="flex gap-6 items-center">
             <a href="#contact" className="editorial-link text-white">Hire me</a>
-            <a href="/Nasibo_Dula_CV.pdf" download className="editorial-link text-white">Download CV</a>
+            <a
+              href="/Nasibo_Dula_CV.pdf"
+              download="Nasibo_Dula_CV.pdf"
+              className="editorial-link text-white"
+            >
+              Download CV
+            </a>
           </div>
         </motion.div>
       </section>
