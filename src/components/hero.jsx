@@ -95,7 +95,7 @@ const Hero = () => {
               animate={done ? { opacity: 1, y: 0, scale: 1 } : {}}
               transition={{ duration: 1, delay: 0.7, ease: "easeOut" }}
               className="w-[min(62vw,340px)] aspect-[3/4]">
-              <img src="/images/profile2.png" alt="Nasibo Dula" className="w-full h-full object-cover" draggable="false" />
+              <img src="/images/profile.png" alt="Nasibo Dula" className="w-full h-full object-cover" draggable="false" />
             </motion.div>
           </Layer>
           
